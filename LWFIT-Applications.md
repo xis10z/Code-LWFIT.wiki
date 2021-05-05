@@ -1,5 +1,5 @@
 LWFIT was used for the analysis of the dataset:
-* SM Shermer, C Jenkins, M Chandler, FC Langbein. **Magnetic resonance spectroscopy data for GABA quantification using MEGAPRESS pulse sequence**. Data set, IEEE Data Port, 15th August 2019. [DOI:10.21227/ak1d-3s20](http://dx.doi.org/10.21227/ak1d-3s20)
+* SM Shermer, C Jenkins, M Chandler, FC Langbein. **Magnetic resonance spectroscopy data for GABA quantification using MEGAPRESS pulse sequence**. Data set, IEEE Data Port, 15th August 2019. [[DOI:10.21227/ak1d-3s20]](http://dx.doi.org/10.21227/ak1d-3s20)
 
 The results are in the matlab live scripts and PDF files below, using the templates from the code. The matlab live scripts without the results are also in the code to serve as example of how to use it in general.
 
