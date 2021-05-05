@@ -29,4 +29,4 @@ The results are in the matlab live scripts and PDF files below, using the templa
     [Notebook_E4d_with_results.pdf](uploads/fdb70a76f2a65269f3ee4f62a12fdc53/Notebook_E4d_with_results.pdf)
 
 Further details on the analysis are available in 
-* CW Jenkins, M Chandler, FC Langbein, SM Shermer. **Benchmarking GABA Quantification: A Ground Truth Data Set and Comparative Analysis of TARQUIN, LCModel, jMRUI and Gannet.** [[arxiv:1909.02163]](https://arxiv.org/abs/1909.02163).
+* CW Jenkins, M Chandler, FC Langbein, SM Shermer. **Benchmarking GABA Quantification: A Ground Truth Data Set and Comparative Analysis of TARQUIN, LCModel, jMRUI and Gannet.** [[arxiv:1909.02163]](https://arxiv.org/abs/1909.02163)
